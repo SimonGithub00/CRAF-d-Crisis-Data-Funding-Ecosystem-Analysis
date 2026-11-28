@@ -1,0 +1,30 @@
+# Dataset export (provided by CRAF'd, not redistributed)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv*/
+venv/
+env/
+.env
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Office lock / temp files
+~$*
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
